@@ -1,0 +1,23 @@
+$sub-color: #fff;
+
+body {
+    background-color: $sub-color;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+
+
+
+
+.about {
+    background-color: $sub-color;
+
+    &__ttl {
+        font-size: 32px;
+        color: #333;
+    }
+}
+
+
+
+
